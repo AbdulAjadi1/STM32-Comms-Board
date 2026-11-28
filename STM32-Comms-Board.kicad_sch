@@ -1,0 +1,60 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b637dd11-881e-416c-a4e0-d630306b37be")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 34.036 42.926)
+		(size 26.924 35.052)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "00e14f67-e382-44ed-8e4c-5dbcb902085e")
+		(property "Sheetname" "MCU_USB_PWR"
+			(at 34.036 42.2144 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_USB_PWR.kicad_sch"
+			(at 34.036 78.5626 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "STM32-Comms-Board"
+				(path "/b637dd11-881e-416c-a4e0-d630306b37be"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
