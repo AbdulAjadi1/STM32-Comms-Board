@@ -4,6 +4,10 @@ A custom-designed 4-layer embedded communications board based on the STM32G474RE
 
 ---
 
+<p align="center">
+  <img src="documentation/images/STM32-Comms-board.png" alt="STM32G474 Communications Board 3D Render" width="900">
+</p>
+
 ## Overview
 
 This project is a custom STM32-based hardware development platform supporting multiple communication protocols commonly used in embedded systems, industrial automation, and data acquisition.
