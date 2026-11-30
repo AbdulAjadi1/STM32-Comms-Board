@@ -62,7 +62,22 @@
         {
           "gap": 0.25,
           "via_gap": 0.25,
+          "width": 0.09
+        },
+        {
+          "gap": 0.25,
+          "via_gap": 0.25,
+          "width": 0.1278
+        },
+        {
+          "gap": 0.25,
+          "via_gap": 0.25,
           "width": 0.15
+        },
+        {
+          "gap": 0.2,
+          "via_gap": 0.25,
+          "width": 0.161
         },
         {
           "gap": 1.2,
@@ -141,7 +156,7 @@
       "rules": {
         "max_error": 0.005,
         "min_clearance": 0.15,
-        "min_connection": 0.15,
+        "min_connection": 0.09,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.3,
@@ -153,7 +168,7 @@
         "min_text_height": 1.0,
         "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.15,
+        "min_track_width": 0.09,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.005,
@@ -205,6 +220,7 @@
       ],
       "track_widths": [
         0.0,
+        0.15,
         0.18,
         0.3,
         0.5
@@ -469,7 +485,7 @@
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
-      "lib_symbol_mismatch": "warning",
+      "lib_symbol_mismatch": "ignore",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
@@ -558,7 +574,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "manufacturing/",
+      "plot": "production/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -742,7 +758,7 @@
         "uuid": "b637dd11-881e-416c-a4e0-d630306b37be"
       }
     ],
-    "used_designators": "Y2",
+    "used_designators": "Y2,CR2",
     "variants": []
   },
   "sheets": [
